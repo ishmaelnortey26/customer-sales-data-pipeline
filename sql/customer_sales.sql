@@ -1,5 +1,6 @@
 -- Customer Sales Summary
 -- Calculate total sales per customer
+-- TODO: Add a filter for completed sales
 
 SELECT
     customer_id,
